@@ -29,3 +29,22 @@ Streamlit Community Cloud:
 1. Conecte o repositorio GitHub
 2. Config: streamlit run app.py
 3. Variaveis de ambiente: SECRET_KEY, SECRET_PREMIUM_KEY, PIX_KEY
+
+## Exemplos de Uso
+
+### Instalação
+```bash
+uv venv && uv pip install -r requirements.txt
+```
+
+### Executar
+```bash
+streamlit run app.py --server.port 8501
+# acesse: http://localhost:8501
+```
+
+### Benchmark
+<!-- TODO: adicionar métricas de desempenho -->
+
+### Caso Real
+<!-- TODO: adicionar caso real de aplicação -->
